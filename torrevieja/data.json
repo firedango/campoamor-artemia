@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:23:51.825964+00:00",
+  "updated_at": "2026-12-22T14:02:05.159987+00:00",
   "area": "Torrevieja",
   "currency": "EUR",
   "budget_filter": {
@@ -9,7 +9,7 @@
   "translation_policy": "Dashboard in italiano; testo originale conservato per verifica",
   "leads": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "Planet Property on Facebook: \"GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA! Looking for a property with amazing ",
       "profile": "",
       "country": "Da verificare",
@@ -23,7 +23,7 @@
       "phone": "",
       "email": "",
       "source": "facebook.com",
-      "url": "https://www.facebook.com/groups/torrevieja.properties/posts/29791870760496977",
+      "url": "https://www.facebook.com/groups/169551720401370/posts/2059768648046325",
       "summary_original": "GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA!\nLooking for a property with amazing income potential and room to add your own personal touch?Well below market value??This could be the perfect property for you....\nThis unique villa sits on an impressive 850m² plot and offers the perfect opportunity to live on the upper level while completing the lower level exact",
       "summary_it": "",
       "summary": "GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA!\nLooking for a property with amazing income potential and room to add your own personal touch?Well below market value??This could be the perfect property for you....\nThis unique villa sits on an impressive 850m² plot and offers the perfect opportunity to live on the upper level while completing the lower level exact",
@@ -33,7 +33,7 @@
       "id": "TRV-0001"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "Planet Property on Facebook: \"GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA! Looking for a property with amazing ",
       "profile": "",
       "country": "Da verificare",
@@ -57,7 +57,7 @@
       "id": "TRV-0002"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "€152.000 voor een appartement vlak bij het strand in Torrevieja? Bekijk deze kans!",
       "profile": "",
       "country": "Da verificare",
@@ -81,7 +81,7 @@
       "id": "TRV-0003"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "Casas Palmeras Real Estate on Facebook: \"🏡 Investeren in Spanje zonder zelf de verhuur te regelen? 🇪🇸💶 In Torr",
       "profile": "",
       "country": "Da verificare",
@@ -105,31 +105,7 @@
       "id": "TRV-0004"
     },
     {
-      "date": "2026-12-21",
-      "name": "Buy an apartment in Spain: a cozy option by the sea | Torrevieja | €279,900",
-      "profile": "",
-      "country": "Da verificare",
-      "language": "Da verificare",
-      "intent": "Acquisto",
-      "request": "Acquisto immobile",
-      "purpose": "Da qualificare",
-      "zone": "Torrevieja",
-      "budget_min": 279900,
-      "budget_max": 279900,
-      "phone": "",
-      "email": "",
-      "source": "youtube.com",
-      "url": "https://www.youtube.com/watch?v=2YiQXVPYJ3Q",
-      "summary_original": "# Buy an apartment in Spain: a cozy option by the sea / Torrevieja / €279,900\n📌 Want to receive a selection of properties in Spain that fit your budget? Contact us: \n\n🌴 APARTMENT IN PUNTA PRIMA, TORREVIEJA – JUST 50 METERS FROM THE SEA!\n\nLooking for a property in Spain near the sea? We present spacious apartments in the prestigious area of ​​Punta Prima, Tor",
-      "summary_it": "",
-      "summary": "# Buy an apartment in Spain: a cozy option by the sea / Torrevieja / €279,900\n📌 Want to receive a selection of properties in Spain that fit your budget? Contact us: \n\n🌴 APARTMENT IN PUNTA PRIMA, TORREVIEJA – JUST 50 METERS FROM THE SEA!\n\nLooking for a property in Spain near the sea? We present spacious apartments in the prestigious area of ​​Punta Prima, Tor",
-      "score": 80,
-      "priority": "Alta",
-      "status": "Da verificare",
-      "id": "TRV-0005"
-    },
-    {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "Villa in Torrevieja kaufen | 267 m², privater Pool & Salzseeblick",
       "profile": "",
       "country": "Da verificare",
@@ -150,10 +126,10 @@
       "score": 80,
       "priority": "Alta",
       "status": "Da verificare",
-      "id": "TRV-0006"
+      "id": "TRV-0005"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "Huis kopen in Torrevieja: wijken, appartementen & nieuwbouw (2026) - Casa De Bas",
       "profile": "",
       "country": "Da verificare",
@@ -174,10 +150,34 @@
       "score": 80,
       "priority": "Alta",
       "status": "Da verificare",
+      "id": "TRV-0006"
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Woning kopen aan de Costa Blanca Zuid | Tomas & Fem Casas",
+      "profile": "",
+      "country": "Da verificare",
+      "language": "Da verificare",
+      "intent": "Acquisto",
+      "request": "Acquisto immobile",
+      "purpose": "Da qualificare",
+      "zone": "Torrevieja",
+      "budget_min": 239900,
+      "budget_max": 490000,
+      "phone": "",
+      "email": "",
+      "source": "tomasfemcasas.com",
+      "url": "https://tomasfemcasas.com/area/costa-blanca-zuid",
+      "summary_original": "Wilt u een woning kopen aan de Costa Blanca Zuid? Vergelijk appartementen, bungalows en villa’s in onder meer Torrevieja, Pilar de la Horadada, Las Colinas en Santa Pola. Kies eerst de omgeving die bij uw dagelijks leven past: een stad, een dorpskern, de kust of een golfresort. Bekijk hieronder het aanbod en open de woningen die aansluiten op uw wensen. Wij ",
+      "summary_it": "",
+      "summary": "Wilt u een woning kopen aan de Costa Blanca Zuid? Vergelijk appartementen, bungalows en villa’s in onder meer Torrevieja, Pilar de la Horadada, Las Colinas en Santa Pola. Kies eerst de omgeving die bij uw dagelijks leven past: een stad, een dorpskern, de kust of een golfresort. Bekijk hieronder het aanbod en open de woningen die aansluiten op uw wensen. Wij ",
+      "score": 80,
+      "priority": "Alta",
+      "status": "Da verificare",
       "id": "TRV-0007"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "Buying in Torrevieja: I Analyze the City, Its Neighborhoods, and Its Potential!",
       "profile": "",
       "country": "Da verificare",
@@ -201,7 +201,7 @@
       "id": "TRV-0008"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "Rico en Radha: appartement in Torrevieja met eigen geld → €17.500 omzet in 11 maanden",
       "profile": "",
       "country": "Da verificare",
@@ -225,31 +225,31 @@
       "id": "TRV-0009"
     },
     {
-      "date": "2026-12-21",
-      "name": "Torrevieja: cena mieszkań i cena/m²",
+      "date": "2026-12-22",
+      "name": "Jim Conway on Facebook: \"Why is there so much property's for sale in Torrevieja\"",
       "profile": "",
       "country": "Da verificare",
       "language": "Da verificare",
-      "intent": "Acquisto",
-      "request": "Acquisto immobile",
-      "purpose": "Da qualificare",
+      "intent": "Investimento immobiliare",
+      "request": "Investitore con capitale/liquidità",
+      "purpose": "Investimento",
       "zone": "Torrevieja",
       "budget_min": null,
       "budget_max": null,
       "phone": "",
       "email": "",
-      "source": "properstar.pl",
-      "url": "https://www.properstar.pl/hiszpania/torrevieja/cena-mieszkania",
-      "summary_original": "Chcesz kupić lub sprzedać nierucomość? sprzedaż wynosi 2749 €/m². sprzedaż mediana cen wynosi 2897 €/m².",
+      "source": "facebook.com",
+      "url": "https://www.facebook.com/groups/739710810136656/posts/2660090664765318",
+      "summary_original": "# Jim Conway on Facebook: \"Why is there so much property's for sale in Torrevieja\"\nWhy is there so much property's for sale in Torrevieja\n- Author: Jim Conway\n- Group: what’s on Orihuela Costa and Torrevieja\n- Posted: 2026-12-04T17:41:12+00:00\n- Shared link: www.idealista.com\n- Links: \n- Reactions: 4\n- Comment count: 25\n- Shares: 0\n- Privacy: Public group\n##",
       "summary_it": "",
-      "summary": "Chcesz kupić lub sprzedać nierucomość? sprzedaż wynosi 2749 €/m². sprzedaż mediana cen wynosi 2897 €/m².",
-      "score": 65,
+      "summary": "# Jim Conway on Facebook: \"Why is there so much property's for sale in Torrevieja\"\nWhy is there so much property's for sale in Torrevieja\n- Author: Jim Conway\n- Group: what’s on Orihuela Costa and Torrevieja\n- Posted: 2026-12-04T17:41:12+00:00\n- Shared link: www.idealista.com\n- Links: \n- Reactions: 4\n- Comment count: 25\n- Shares: 0\n- Privacy: Public group\n##",
+      "score": 75,
       "priority": "Media",
       "status": "Da verificare",
       "id": "TRV-0010"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "name": "10 best places to buy abroad in 2027",
       "profile": "",
       "country": "Da verificare",
@@ -274,7 +274,7 @@
     }
   ],
   "market": {
-    "sources_checked": 103,
+    "sources_checked": 104,
     "new_signals": 11,
     "high_priority": 7,
     "with_contact": 0,
@@ -320,7 +320,7 @@
         "url": "https://torrevieja.es/en/noticias/2026-05-12-torrevieja-now-has-over-113000-registered-inhabitants-and-is-consolidating-its"
       }
     ],
-    "last_tavily_run": "2026-12-21T15:23:51.825964+00:00",
+    "last_tavily_run": "2026-12-22T14:02:05.159987+00:00",
     "last_manual_research": "2026-08-27T23:25:51+02:00"
   }
 }
