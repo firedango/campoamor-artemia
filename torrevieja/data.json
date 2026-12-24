@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:50:13.579839+00:00",
+  "updated_at": "2026-12-24T13:55:04.012440+00:00",
   "area": "Torrevieja",
   "currency": "EUR",
   "budget_filter": {
@@ -9,7 +9,7 @@
   "translation_policy": "Dashboard in italiano; testo originale conservato per verifica",
   "leads": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "name": "Planet Property on Facebook: \"GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA! Looking for a property with amazing ",
       "profile": "",
       "country": "Da verificare",
@@ -23,7 +23,7 @@
       "phone": "",
       "email": "",
       "source": "facebook.com",
-      "url": "https://www.facebook.com/groups/169551720401370/posts/2059768648046325",
+      "url": "https://www.facebook.com/groups/torrevieja.properties/posts/29791870760496977",
       "summary_original": "GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA!\nLooking for a property with amazing income potential and room to add your own personal touch?Well below market value??This could be the perfect property for you....\nThis unique villa sits on an impressive 850m² plot and offers the perfect opportunity to live on the upper level while completing the lower level exact",
       "summary_it": "",
       "summary": "GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA!\nLooking for a property with amazing income potential and room to add your own personal touch?Well below market value??This could be the perfect property for you....\nThis unique villa sits on an impressive 850m² plot and offers the perfect opportunity to live on the upper level while completing the lower level exact",
@@ -33,7 +33,7 @@
       "id": "TRV-0001"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "name": "Planet Property on Facebook: \"GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA! Looking for a property with amazing ",
       "profile": "",
       "country": "Da verificare",
@@ -57,31 +57,31 @@
       "id": "TRV-0002"
     },
     {
-      "date": "2026-12-23",
-      "name": "Mikasa-Vastgoed on Instagram: \"☀️ VOLLEDIG GERENOVEERD APPARTEMENT IN TORREVIEJA VOOR SLECHTS €148.900! 🏡 Op z",
+      "date": "2026-12-24",
+      "name": "Casa Bonita Property on Facebook: \"🇪🇸 Investment Apartments in the Centre of Torrevieja – 600 Metres from the ",
       "profile": "",
       "country": "Da verificare",
       "language": "Da verificare",
-      "intent": "Investimento immobiliare",
-      "request": "Investitore con capitale/liquidità",
-      "purpose": "Investimento",
+      "intent": "Acquisto",
+      "request": "Acquisto immobile",
+      "purpose": "Da qualificare",
       "zone": "Torrevieja",
-      "budget_min": 148900,
-      "budget_max": 405311,
+      "budget_min": 129800,
+      "budget_max": 129800,
       "phone": "",
       "email": "",
-      "source": "instagram.com",
-      "url": "https://www.instagram.com/p/DgiTDrLDlHU",
-      "summary_original": "# Mikasa-Vastgoed on Instagram: \"☀️ VOLLEDIG GERENOVEERD APPARTEMENT IN TORREVIEJA VOOR SLECHTS €148.900! 🏡 Op zoek naar een betaalba…\"\n\n☀️ VOLLEDIG GERENOVEERD APPARTEMENT IN TORREVIEJA VOOR SLECHTS €148.900! 🏡\n\nOp zoek naar een betaalbaar appartement aan de Costa Blanca? Dit prachtige, volledig gerenoveerde appartement in de populaire wijk Nuevo Torrevieja",
+      "source": "facebook.com",
+      "url": "https://www.facebook.com/groups/apartamentytorrevieja/posts/998069169727745",
+      "summary_original": "# Casa Bonita Property on Facebook: \"🇪🇸 Investment Apartments in the Centre of Torrevieja – 600 Metres from the Beach, Rooftop Swimming P…\"\n\n🇪🇸 Investment Apartments in the Centre of Torrevieja – 600 Metres from the Beach, Rooftop Swimming Pool and SPA Area\n\n💶 Prices from €129,800\n\nIn the very heart of Torrevieja, on Spain's Costa Blanca, an exclusive reside",
       "summary_it": "",
-      "summary": "# Mikasa-Vastgoed on Instagram: \"☀️ VOLLEDIG GERENOVEERD APPARTEMENT IN TORREVIEJA VOOR SLECHTS €148.900! 🏡 Op zoek naar een betaalba…\"\n\n☀️ VOLLEDIG GERENOVEERD APPARTEMENT IN TORREVIEJA VOOR SLECHTS €148.900! 🏡\n\nOp zoek naar een betaalbaar appartement aan de Costa Blanca? Dit prachtige, volledig gerenoveerde appartement in de populaire wijk Nuevo Torrevieja",
+      "summary": "# Casa Bonita Property on Facebook: \"🇪🇸 Investment Apartments in the Centre of Torrevieja – 600 Metres from the Beach, Rooftop Swimming P…\"\n\n🇪🇸 Investment Apartments in the Centre of Torrevieja – 600 Metres from the Beach, Rooftop Swimming Pool and SPA Area\n\n💶 Prices from €129,800\n\nIn the very heart of Torrevieja, on Spain's Costa Blanca, an exclusive reside",
       "score": 100,
       "priority": "Alta",
       "status": "Da verificare",
       "id": "TRV-0003"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "name": "Villa in Torrevieja kaufen | 267 m², privater Pool & Salzseeblick",
       "profile": "",
       "country": "Da verificare",
@@ -105,7 +105,7 @@
       "id": "TRV-0004"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "name": "Rico en Radha: appartement in Torrevieja met eigen geld → €17.500 omzet in 11 maanden",
       "profile": "",
       "country": "Da verificare",
@@ -129,7 +129,7 @@
       "id": "TRV-0005"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "name": "10 best places to buy abroad in 2027",
       "profile": "",
       "country": "Da verificare",
@@ -138,15 +138,15 @@
       "request": "Acquisto immobile",
       "purpose": "Da qualificare",
       "zone": "Torrevieja",
-      "budget_min": 192527,
-      "budget_max": 192527,
+      "budget_min": 100000,
+      "budget_max": 371919,
       "phone": "",
       "email": "",
       "source": "aplaceinthesun.com",
       "url": "https://www.aplaceinthesun.com/articles/2026/12/where-are-the-10-best-places-to-buy-abroad-in-2027",
-      "summary_original": "# The best places to buy a property abroad in 2027\n## Where are the 10 best places to buy abroad in 2027?\nHere at home, we are staring down the barrel of horrific heating bills, unfriendly tax changes are piling up, and mortgage rates look set to rise again. It’s not hard to think the grass is greener elsewhere.\n\nBut where are people looking to buy a home ri",
+      "summary_original": "# Where are the 10 best places to buy abroad in 2027?\nBut where are people looking to buy a home right now? Our 10 best places to buy abroad index for 2027 will reveal the hot spots!\n\nA deep dive into your property enquiries across aplaceinthesun.com reveals where is most in demand – and how much you are looking to spend in each of the locations.\n\n## 1. Spai",
       "summary_it": "",
-      "summary": "# The best places to buy a property abroad in 2027\n## Where are the 10 best places to buy abroad in 2027?\nHere at home, we are staring down the barrel of horrific heating bills, unfriendly tax changes are piling up, and mortgage rates look set to rise again. It’s not hard to think the grass is greener elsewhere.\n\nBut where are people looking to buy a home ri",
+      "summary": "# Where are the 10 best places to buy abroad in 2027?\nBut where are people looking to buy a home right now? Our 10 best places to buy abroad index for 2027 will reveal the hot spots!\n\nA deep dive into your property enquiries across aplaceinthesun.com reveals where is most in demand – and how much you are looking to spend in each of the locations.\n\n## 1. Spai",
       "score": 60,
       "priority": "Media",
       "status": "Da verificare",
@@ -154,7 +154,7 @@
     }
   ],
   "market": {
-    "sources_checked": 101,
+    "sources_checked": 96,
     "new_signals": 6,
     "high_priority": 4,
     "with_contact": 0,
@@ -200,7 +200,7 @@
         "url": "https://torrevieja.es/en/noticias/2026-05-12-torrevieja-now-has-over-113000-registered-inhabitants-and-is-consolidating-its"
       }
     ],
-    "last_tavily_run": "2026-12-23T13:50:13.579839+00:00",
+    "last_tavily_run": "2026-12-24T13:55:04.012440+00:00",
     "last_manual_research": "2026-08-27T23:25:51+02:00"
   }
 }
