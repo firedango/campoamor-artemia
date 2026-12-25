@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:55:04.012440+00:00",
+  "updated_at": "2026-12-25T13:48:21.893187+00:00",
   "area": "Torrevieja",
   "currency": "EUR",
   "budget_filter": {
@@ -9,31 +9,7 @@
   "translation_policy": "Dashboard in italiano; testo originale conservato per verifica",
   "leads": [
     {
-      "date": "2026-12-24",
-      "name": "Planet Property on Facebook: \"GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA! Looking for a property with amazing ",
-      "profile": "",
-      "country": "Da verificare",
-      "language": "Da verificare",
-      "intent": "Investimento immobiliare",
-      "request": "Investitore con capitale/liquidità",
-      "purpose": "Investimento",
-      "zone": "Torrevieja",
-      "budget_min": 347110,
-      "budget_max": 347110,
-      "phone": "",
-      "email": "",
-      "source": "facebook.com",
-      "url": "https://www.facebook.com/groups/torrevieja.properties/posts/29791870760496977",
-      "summary_original": "GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA!\nLooking for a property with amazing income potential and room to add your own personal touch?Well below market value??This could be the perfect property for you....\nThis unique villa sits on an impressive 850m² plot and offers the perfect opportunity to live on the upper level while completing the lower level exact",
-      "summary_it": "",
-      "summary": "GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA!\nLooking for a property with amazing income potential and room to add your own personal touch?Well below market value??This could be the perfect property for you....\nThis unique villa sits on an impressive 850m² plot and offers the perfect opportunity to live on the upper level while completing the lower level exact",
-      "score": 100,
-      "priority": "Alta",
-      "status": "Da verificare",
-      "id": "TRV-0001"
-    },
-    {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "name": "Planet Property on Facebook: \"GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA! Looking for a property with amazing ",
       "profile": "",
       "country": "Da verificare",
@@ -54,10 +30,10 @@
       "score": 100,
       "priority": "Alta",
       "status": "Da verificare",
-      "id": "TRV-0002"
+      "id": "TRV-0001"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "name": "Casa Bonita Property on Facebook: \"🇪🇸 Investment Apartments in the Centre of Torrevieja – 600 Metres from the ",
       "profile": "",
       "country": "Da verificare",
@@ -78,10 +54,10 @@
       "score": 100,
       "priority": "Alta",
       "status": "Da verificare",
-      "id": "TRV-0003"
+      "id": "TRV-0002"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "name": "Villa in Torrevieja kaufen | 267 m², privater Pool & Salzseeblick",
       "profile": "",
       "country": "Da verificare",
@@ -102,10 +78,34 @@
       "score": 80,
       "priority": "Alta",
       "status": "Da verificare",
+      "id": "TRV-0003"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Appartement te koop in Torrevieja - € 390.000 - 3 slaapkamers - 89m² - Immoweb",
+      "profile": "",
+      "country": "Da verificare",
+      "language": "Da verificare",
+      "intent": "Acquisto",
+      "request": "Acquisto immobile",
+      "purpose": "Da qualificare",
+      "zone": "Torrevieja",
+      "budget_min": 390000,
+      "budget_max": 390000,
+      "phone": "",
+      "email": "",
+      "source": "immoweb.be",
+      "url": "https://www.immoweb.be/nl/zoekertje/appartement/te-koop/torrevieja/03185/22071607",
+      "summary_original": "Immoweb\n\nType pand\n\nTools\n\nType pand\n\nTools\n\nVind een professional\n\nSchatten\n\nEigenaar\n\nTot jouw dienst\n\nAdvies en inspiratie\n\nJavascript is vereist\n\nGebruik een andere browser met Javascript ingeschakeld.\n\n# Appartement te koop\n\n€ 390.000 390000€\n\n3 slaapkamers\n89\n\nm² \n\nvierkante meters\n\n## Overzicht\n\n## Omschrijving\n\n​Appartement met 3 slaapkamers aan het ",
+      "summary_it": "",
+      "summary": "Immoweb\n\nType pand\n\nTools\n\nType pand\n\nTools\n\nVind een professional\n\nSchatten\n\nEigenaar\n\nTot jouw dienst\n\nAdvies en inspiratie\n\nJavascript is vereist\n\nGebruik een andere browser met Javascript ingeschakeld.\n\n# Appartement te koop\n\n€ 390.000 390000€\n\n3 slaapkamers\n89\n\nm² \n\nvierkante meters\n\n## Overzicht\n\n## Omschrijving\n\n​Appartement met 3 slaapkamers aan het ",
+      "score": 80,
+      "priority": "Alta",
+      "status": "Da verificare",
       "id": "TRV-0004"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "name": "Rico en Radha: appartement in Torrevieja met eigen geld → €17.500 omzet in 11 maanden",
       "profile": "",
       "country": "Da verificare",
@@ -129,25 +129,25 @@
       "id": "TRV-0005"
     },
     {
-      "date": "2026-12-24",
-      "name": "10 best places to buy abroad in 2027",
+      "date": "2026-12-25",
+      "name": "Jim Conway on Facebook: \"Why is there so much property's for sale in Torrevieja\"",
       "profile": "",
       "country": "Da verificare",
       "language": "Da verificare",
-      "intent": "Acquisto",
-      "request": "Acquisto immobile",
-      "purpose": "Da qualificare",
+      "intent": "Investimento immobiliare",
+      "request": "Investitore con capitale/liquidità",
+      "purpose": "Investimento",
       "zone": "Torrevieja",
-      "budget_min": 100000,
-      "budget_max": 371919,
+      "budget_min": null,
+      "budget_max": null,
       "phone": "",
       "email": "",
-      "source": "aplaceinthesun.com",
-      "url": "https://www.aplaceinthesun.com/articles/2026/12/where-are-the-10-best-places-to-buy-abroad-in-2027",
-      "summary_original": "# Where are the 10 best places to buy abroad in 2027?\nBut where are people looking to buy a home right now? Our 10 best places to buy abroad index for 2027 will reveal the hot spots!\n\nA deep dive into your property enquiries across aplaceinthesun.com reveals where is most in demand – and how much you are looking to spend in each of the locations.\n\n## 1. Spai",
+      "source": "facebook.com",
+      "url": "https://www.facebook.com/groups/739710810136656/posts/2660090664765318",
+      "summary_original": "# Jim Conway on Facebook: \"Why is there so much property's for sale in Torrevieja\"\nWhy is there so much property's for sale in Torrevieja\n- Author: Jim Conway\n- Group: what’s on Orihuela Costa and Torrevieja\n- Posted: 2026-12-04T17:41:12+00:00\n- Shared link: www.idealista.com\n- Links: \n- Reactions: 4\n- Comment count: 25\n- Shares: 0\n- Privacy: Public group [.",
       "summary_it": "",
-      "summary": "# Where are the 10 best places to buy abroad in 2027?\nBut where are people looking to buy a home right now? Our 10 best places to buy abroad index for 2027 will reveal the hot spots!\n\nA deep dive into your property enquiries across aplaceinthesun.com reveals where is most in demand – and how much you are looking to spend in each of the locations.\n\n## 1. Spai",
-      "score": 60,
+      "summary": "# Jim Conway on Facebook: \"Why is there so much property's for sale in Torrevieja\"\nWhy is there so much property's for sale in Torrevieja\n- Author: Jim Conway\n- Group: what’s on Orihuela Costa and Torrevieja\n- Posted: 2026-12-04T17:41:12+00:00\n- Shared link: www.idealista.com\n- Links: \n- Reactions: 4\n- Comment count: 25\n- Shares: 0\n- Privacy: Public group [.",
+      "score": 75,
       "priority": "Media",
       "status": "Da verificare",
       "id": "TRV-0006"
@@ -200,7 +200,7 @@
         "url": "https://torrevieja.es/en/noticias/2026-05-12-torrevieja-now-has-over-113000-registered-inhabitants-and-is-consolidating-its"
       }
     ],
-    "last_tavily_run": "2026-12-24T13:55:04.012440+00:00",
+    "last_tavily_run": "2026-12-25T13:48:21.893187+00:00",
     "last_manual_research": "2026-08-27T23:25:51+02:00"
   }
 }
