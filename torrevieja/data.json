@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:41:07.710274+00:00",
+  "updated_at": "2026-12-29T15:01:48.098789+00:00",
   "area": "Torrevieja",
   "currency": "EUR",
   "budget_filter": {
@@ -9,7 +9,7 @@
   "translation_policy": "Dashboard in italiano; testo originale conservato per verifica",
   "leads": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "name": "Chris O'Leary on Facebook: \"**GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA!** Looking for a property with amazin",
       "profile": "",
       "country": "Da verificare",
@@ -33,7 +33,7 @@
       "id": "TRV-0001"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "name": "Planet Property on Facebook: \"GREAT INVESTMENT OPPORTUNITY IN TORREVIEJA! Looking for a property with amazing ",
       "profile": "",
       "country": "Da verificare",
@@ -57,7 +57,7 @@
       "id": "TRV-0002"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "name": "Ro Bert on Facebook: \"Una pareja busca comprar una vivienda de 1 o 2 dormitorios, con un presupuesto de 70.000",
       "profile": "",
       "country": "Da verificare",
@@ -81,7 +81,31 @@
       "id": "TRV-0003"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
+      "name": "Want to Buy Property in Spain? 🌴 2 Beds, 2 Baths & Terrace in Punta Prima, Spain | €279,900",
+      "profile": "",
+      "country": "Da verificare",
+      "language": "Da verificare",
+      "intent": "Acquisto",
+      "request": "Acquisto immobile",
+      "purpose": "Da qualificare",
+      "zone": "Torrevieja",
+      "budget_min": 279900,
+      "budget_max": 279900,
+      "phone": "",
+      "email": "",
+      "source": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=4fJK_-NnmiM",
+      "summary_original": "# Want to Buy Property in Spain? 🌴 2 Beds, 2 Baths & Terrace in Punta Prima, Spain / €279,900\nDiscover this beautiful apartment for sale in Punta Prima, Torrevieja, Spain! 🇪🇸 Looking for your dream home on the Costa Blanca? In today's property tour, Renato from Alegria Real Estate takes you inside a spacious Mediterranean-style apartment in one of the most a",
+      "summary_it": "",
+      "summary": "# Want to Buy Property in Spain? 🌴 2 Beds, 2 Baths & Terrace in Punta Prima, Spain / €279,900\nDiscover this beautiful apartment for sale in Punta Prima, Torrevieja, Spain! 🇪🇸 Looking for your dream home on the Costa Blanca? In today's property tour, Renato from Alegria Real Estate takes you inside a spacious Mediterranean-style apartment in one of the most a",
+      "score": 80,
+      "priority": "Alta",
+      "status": "Da verificare",
+      "id": "TRV-0004"
+    },
+    {
+      "date": "2026-12-29",
       "name": "Villa in Torrevieja kaufen | 267 m², privater Pool & Salzseeblick",
       "profile": "",
       "country": "Da verificare",
@@ -102,10 +126,10 @@
       "score": 80,
       "priority": "Alta",
       "status": "Da verificare",
-      "id": "TRV-0004"
+      "id": "TRV-0005"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "name": "Appartement te koop in Torrevieja - € 390.000 - 3 slaapkamers - 89m² - Immoweb",
       "profile": "",
       "country": "Da verificare",
@@ -126,35 +150,11 @@
       "score": 80,
       "priority": "Alta",
       "status": "Da verificare",
-      "id": "TRV-0005"
-    },
-    {
-      "date": "2026-12-28",
-      "name": "Huis kopen in Torrevieja: wijken, appartementen & nieuwbouw (2026) - Casa De Bas",
-      "profile": "",
-      "country": "Da verificare",
-      "language": "Da verificare",
-      "intent": "Acquisto",
-      "request": "Acquisto immobile",
-      "purpose": "Da qualificare",
-      "zone": "Torrevieja",
-      "budget_min": 212100,
-      "budget_max": 250000,
-      "phone": "",
-      "email": "",
-      "source": "casadebas.nl",
-      "url": "https://www.casadebas.nl/news/een-woning-kopen-in-denia-wonen-woningtypes-en-aankoopchecklist",
-      "summary_original": "U heeft € 250.000 beschikbaar en wilt een woning kopen in Torrevieja. Kiest u voor een appartement vlak bij Playa del Cura, een bungalow met een privéterras in La Mata of een woning in een modern wooncomplex met zwembad? Zelfs wanneer de vraagprijzen vergelijkbaar zijn, kunnen de woonruimte, bereikbaarheid, gemeenschappelijke kosten en mogelijkheden voor toe",
-      "summary_it": "",
-      "summary": "U heeft € 250.000 beschikbaar en wilt een woning kopen in Torrevieja. Kiest u voor een appartement vlak bij Playa del Cura, een bungalow met een privéterras in La Mata of een woning in een modern wooncomplex met zwembad? Zelfs wanneer de vraagprijzen vergelijkbaar zijn, kunnen de woonruimte, bereikbaarheid, gemeenschappelijke kosten en mogelijkheden voor toe",
-      "score": 80,
-      "priority": "Alta",
-      "status": "Da verificare",
       "id": "TRV-0006"
     },
     {
-      "date": "2026-12-28",
-      "name": "EKRA Real Estate - North Cyprus, Spain on Facebook: \"🇪🇸 Hiszpania, Torrevieja – wyjątkowy apartament w pierwsz",
+      "date": "2026-12-29",
+      "name": "Danuta Szapucko Select Estate on Instagram: \"🌴 Nowe apartamenty blisko morza – Torrevieja, Costa Blanca · od 2",
       "profile": "",
       "country": "Da verificare",
       "language": "Da verificare",
@@ -166,18 +166,18 @@
       "budget_max": null,
       "phone": "",
       "email": "",
-      "source": "facebook.com",
-      "url": "https://www.facebook.com/groups/1453417631557912/posts/4708857859347190",
-      "summary_original": "# EKRA Real Estate - North Cyprus, Spain on Facebook: \"🇪🇸 Hiszpania, Torrevieja – wyjątkowy apartament w pierwszej linii brzegowej z panoramicznym widokiem…\"\n\n🇪🇸 Hiszpania, Torrevieja – wyjątkowy apartament w pierwszej linii brzegowej z panoramicznym widokiem na morze!\n\nCena: 429 000 €\n\nZamieszkaj nad Morzem Śródziemnym i ciesz się spektakularnym widokiem na",
+      "source": "instagram.com",
+      "url": "https://www.instagram.com/reel/DhfBB5BPFMk",
+      "summary_original": "# Danuta Szapucko Select Estate on Instagram: \"🌴 Nowe apartamenty blisko morza – Torrevieja, Costa Blanca · od 268 000 € Nowe apartamenty z 1, 2 lu…\"\n\n🌴 Nowe apartamenty blisko morza – Torrevieja, Costa Blanca · od 268 000 €\n\nNowe apartamenty z 1, 2 lub 3 sypialniami i szerokimi tarasami, a na ostatnim piętrze z prywatnym solarium. Kuchnia otwarta na salon, ",
       "summary_it": "",
-      "summary": "# EKRA Real Estate - North Cyprus, Spain on Facebook: \"🇪🇸 Hiszpania, Torrevieja – wyjątkowy apartament w pierwszej linii brzegowej z panoramicznym widokiem…\"\n\n🇪🇸 Hiszpania, Torrevieja – wyjątkowy apartament w pierwszej linii brzegowej z panoramicznym widokiem na morze!\n\nCena: 429 000 €\n\nZamieszkaj nad Morzem Śródziemnym i ciesz się spektakularnym widokiem na",
-      "score": 75,
+      "summary": "# Danuta Szapucko Select Estate on Instagram: \"🌴 Nowe apartamenty blisko morza – Torrevieja, Costa Blanca · od 268 000 € Nowe apartamenty z 1, 2 lu…\"\n\n🌴 Nowe apartamenty blisko morza – Torrevieja, Costa Blanca · od 268 000 €\n\nNowe apartamenty z 1, 2 lub 3 sypialniami i szerokimi tarasami, a na ostatnim piętrze z prywatnym solarium. Kuchnia otwarta na salon, ",
+      "score": 65,
       "priority": "Media",
       "status": "Da verificare",
       "id": "TRV-0007"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "name": "10 best places to buy abroad in 2027",
       "profile": "",
       "country": "Da verificare",
@@ -202,7 +202,7 @@
     }
   ],
   "market": {
-    "sources_checked": 108,
+    "sources_checked": 115,
     "new_signals": 8,
     "high_priority": 6,
     "with_contact": 0,
@@ -248,7 +248,7 @@
         "url": "https://torrevieja.es/en/noticias/2026-05-12-torrevieja-now-has-over-113000-registered-inhabitants-and-is-consolidating-its"
       }
     ],
-    "last_tavily_run": "2026-12-28T16:41:07.710274+00:00",
+    "last_tavily_run": "2026-12-29T15:01:48.098789+00:00",
     "last_manual_research": "2026-08-27T23:25:51+02:00"
   }
 }
